@@ -2,7 +2,7 @@
 
 **Free, offline linter for n8n workflow exports.** Asked Claude Code, Cursor or ChatGPT for an n8n workflow? Run this before you import or share the JSON. It finds the structural mistakes that make an import fail or a workflow break silently. One Python file, standard library only.
 
-![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: MIT](https://img.shields.io/badge/License-MIT-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
+![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: Free Sampler](https://img.shields.io/badge/License-Free%20Sampler-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
 
 ## What it checks
 
@@ -74,4 +74,4 @@ python3 -m unittest discover -s tests -v
 
 ## License
 
-MIT for this Lite version, see [LICENSE](LICENSE). Flow Lint Pro is a separate, paid product by Northline Systems. Questions: northlinesystems@proton.me
+Free to use, modify and share (Northline Systems Free Sampler License, see [LICENSE](LICENSE)); not for resale. Flow Lint Pro is a separate, paid product by Northline Systems. Questions: northlinesystems@proton.me

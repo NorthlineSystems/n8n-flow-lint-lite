@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Flow Lint Lite for n8n - free, offline structure check for n8n workflow JSON exports.
-Northline Systems · MIT License · Pro version: https://payhip.com/b/4ToI9
+Northline Systems · Free Sampler License · Pro version: https://payhip.com/b/4ToI9
 Python 3.8+, standard library only, read-only.
 
 Lite checks: N01 valid export, N02 broken connections, N03 orphan nodes, N04 no trigger,

@@ -10,7 +10,7 @@ Status: staged locally. Nothing pushed, no account created. Push the contents of
 | Description / About (164 chars, ≤ 350) | Free offline linter for n8n workflow JSON: broken connections, missing node references, duplicate names, orphan nodes. Check AI-written n8n workflows before import. |
 | Website | https://payhip.com/b/4ToI9 |
 | Topics (12, GitHub allows up to 20) | `n8n` `n8n-workflow` `n8n-workflows` `workflow-automation` `linter` `json-validation` `claude-code` `ai-coding` `automation` `python` `low-code` `agent-skills` |
-| License | MIT (Lite code only; the Pro version is not in this repo) |
+| License | Northline Systems Free Sampler License v1.0 (not open source; Pro version is not in this repo) |
 | Issues | On (templates in `.github/ISSUE_TEMPLATE/`, blank issues off, link to Pro) |
 | Discussions | Off at launch |
 | CI | `.github/workflows/tests.yml` runs the tests on Python 3.8 and 3.12 |
