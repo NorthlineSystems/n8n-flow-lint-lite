@@ -2,7 +2,7 @@
 
 **Free, offline linter for n8n workflow exports.** Asked Claude Code, Cursor or ChatGPT for an n8n workflow? Run this before you import or share the JSON. It finds the structural mistakes that make an import fail or a workflow break silently. One Python file, standard library only.
 
-![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: Free Sampler](https://img.shields.io/badge/License-Free%20Sampler-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
+[![tests](https://github.com/NorthlineSystems/n8n-flow-lint-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/NorthlineSystems/n8n-flow-lint-lite/actions/workflows/tests.yml) ![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: Free Sampler](https://img.shields.io/badge/License-Free%20Sampler-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
 
 ## What it checks
 
@@ -44,6 +44,9 @@ Exit code 0 = nothing blocking, 1 = findings at or above `--fail-on`. Tell your 
         fix: Add a Schedule, Webhook or app trigger
 == examples/good-workflow.json
   PASS  no structural problems found
+
+Not checked by Lite (Flow Lint Pro): N05 hardcoded credentials, N06 unauthenticated webhooks, N07 HTTP timeout/retry, N09 error workflow, N11 disabled nodes, N12 pinned customer data
+Pro version: https://payhip.com/b/4ToI9
 ```
 
 ## Lite vs Pro
@@ -58,7 +61,7 @@ Exit code 0 = nothing blocking, 1 = findings at or above `--fail-on`. Tell your 
 | Score per workflow and JSON output | | ✅ |
 | Agent skill for Claude Code / Codex with a build workflow (plan nodes, write JSON, lint, fix, hand over) and a Cursor rule | | ✅ |
 
-**[Get Flow Lint Pro on Payhip →](https://payhip.com/b/4ToI9)** · [Product page](https://northlinesystems.pages.dev/flow-lint-n8n?utm_source=github&utm_medium=readme&utm_campaign=n8n-flow-lint-lite)
+**[Pro version on the website →](https://northlinesystems.pages.dev/flow-lint-n8n?utm_source=github&utm_medium=readme&utm_campaign=n8n-flow-lint-lite)** · [Buy Pro on Payhip](https://payhip.com/b/4ToI9)
 
 ## Notes
 
@@ -74,4 +77,4 @@ python3 -m unittest discover -s tests -v
 
 ## License
 
-Free to use, modify and share (Northline Systems Free Sampler License, see [LICENSE](LICENSE)); not for resale. Flow Lint Pro is a separate, paid product by Northline Systems. Questions: northlinesystems@proton.me
+Free to use, modify and share (Northline Systems Free Sampler License v1.0, see [LICENSE](LICENSE)); not for resale. Flow Lint Pro is a separate, paid product by Northline Systems. Questions: northlinesystems@proton.me
