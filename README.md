@@ -18,7 +18,7 @@
 ## Quick start (30 seconds)
 
 ```bash
-git clone https://github.com/OWNER/n8n-flow-lint-lite.git
+git clone https://github.com/NorthlineSystems/n8n-flow-lint-lite.git
 python3 n8n-flow-lint-lite/flow_lint_lite.py my-workflow.json
 python3 n8n-flow-lint-lite/flow_lint_lite.py workflows/                 # every .json in a folder
 python3 n8n-flow-lint-lite/flow_lint_lite.py my-workflow.json --fail-on WARN   # for CI
