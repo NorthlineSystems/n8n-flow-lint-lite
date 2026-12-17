@@ -15,6 +15,14 @@
 | N08 | FAIL | Expression references a missing node (`$('Name')` / `$node['Name']`), typical after a rename |
 | N10 | FAIL | Duplicate node names |
 
+## Short example
+
+```text
+$ python3 flow_lint_lite.py examples/broken-workflow.json
+  FAIL N02  [Enrich Lead] Connection starts at a node that does not exist
+        fix: Remove the stale connection or re-add the node
+```
+
 ## Quick start (30 seconds)
 
 ```bash
@@ -46,12 +54,11 @@ Exit code 0 = nothing blocking, 1 = findings at or above `--fail-on`. Tell your 
   PASS  no structural problems found
 
 Not checked by Lite (Flow Lint Pro): N05 hardcoded credentials, N06 unauthenticated webhooks, N07 HTTP timeout/retry, N09 error workflow, N11 disabled nodes, N12 pinned customer data
-Pro version: https://payhip.com/b/4ToI9
 ```
 
 ## Lite vs Pro
 
-| | Lite (this repo, free) | [Flow Lint Pro](https://payhip.com/b/4ToI9) |
+| | Lite (this repo, free) | Flow Lint Pro |
 |---|:---:|:---:|
 | Structure checks N01, N02, N03, N04, N08, N10 | ✅ | ✅ |
 | N05 hardcoded credentials (OpenAI, Stripe, Slack, GitHub, AWS, Google keys, Bearer tokens, Authorization headers) | | ✅ |
@@ -61,13 +68,19 @@ Pro version: https://payhip.com/b/4ToI9
 | Score per workflow and JSON output | | ✅ |
 | Agent skill for Claude Code / Codex with a build workflow (plan nodes, write JSON, lint, fix, hand over) and a Cursor rule | | ✅ |
 
-**[Pro version on the website →](https://northlinesystems.pages.dev/flow-lint-n8n?utm_source=github&utm_medium=readme&utm_campaign=n8n-flow-lint-lite)** · [Buy Pro on Payhip](https://payhip.com/b/4ToI9)
+Flow Lint Pro details and purchase: see the primary link at the end of this README.
 
-## Notes
+## Limits
 
 Works on exports from the n8n editor (… > Download) and on JSON written by an AI agent. It reads the file only, nothing is sent anywhere. Pattern-based checks can miss problems, so still test the workflow in n8n.
 
 n8n is a trademark of its owner. This project is independent and not affiliated with n8n.
+
+## Support
+
+Questions, bug reports or a false positive? Open an issue in this repository, or email northlinesystems@proton.me with the command you ran, the output (secrets masked) and your Python version. Please do not paste private code or credentials into a public issue.
+
+**Primary link: [Flow Lint Pro: features and purchase](https://northlinesystems.pages.dev/flow-lint-n8n?utm_source=github&utm_medium=readme&utm_campaign=n8n-flow-lint-lite)**
 
 ## Tests
 
